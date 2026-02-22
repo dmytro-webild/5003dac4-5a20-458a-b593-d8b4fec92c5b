@@ -91,7 +91,7 @@ function ProductPageContent({ params }: ProductPageProps) {
                 <ReactLenis root>
                     <div id="nav" data-section="nav">
                         <NavbarStyleCentered
-                            navItems={[{ name: "Home", id: "/" }]}
+                            navItems={[{name:"Home",id:"/"},{name:"Shop",id:"/shop"},{name:"Blog",id:"/blog"},{name:"About",id:"#about"},{name:"Testimonials",id:"#testimonials"},{name:"FAQ",id:"#faq"}]}
                             brandName="Hookah Haven"
                             className="py-4"
                             button={{ text: "Cart", onClick: () => setCartOpen(true) }}
@@ -105,7 +105,7 @@ function ProductPageContent({ params }: ProductPageProps) {
                     <div id="footer" data-section="footer">
                         <FooterBaseCard 
                             logoText="Hookah Haven"
-                            columns={[{ title: "Shop", items: [{ label: "Hookahs", href: "products" }, { label: "Tobacco", href: "products" }, { label: "Charcoal", href: "products" }, { label: "Accessories", href: "products" }] }, { title: "About Us", items: [{ label: "Our Story", href: "about" }, { label: "Customer Reviews", href: "testimonials" }] }, { title: "Support", items: [{ label: "FAQ", href: "faq" }, { label: "Contact", href: "contact" }, { label: "Shipping & Returns", href: "#" }] }]}
+                            columns={[{ title: "Shop", items: [{ label: "Hookahs", href: "/shop" }, { label: "Tobacco", href: "/shop" }, { label: "Charcoal", href: "/shop" }, { label: "Accessories", href: "/shop" }] }, { title: "About Us", items: [{ label: "Our Story", href: "#about" }, { label: "Customer Reviews", href: "#testimonials" }] }, { title: "Support", items: [{ label: "FAQ", href: "#faq" }, { label: "Contact", href: "#contact" }, { label: "Shipping & Returns", href: "#" }] }]} 
                             copyrightText="© 2024 Hookah Haven. All rights reserved."
                         />
                     </div>
@@ -131,7 +131,7 @@ function ProductPageContent({ params }: ProductPageProps) {
                 <ReactLenis root>
                     <div id="nav" data-section="nav">
                         <NavbarStyleCentered
-                            navItems={[{ name: "Home", id: "/" }]}
+                            navItems={[{name:"Home",id:"/"},{name:"Shop",id:"/shop"},{name:"Blog",id:"/blog"},{name:"About",id:"#about"},{name:"Testimonials",id:"#testimonials"},{name:"FAQ",id:"#faq"}]}
                             brandName="Hookah Haven"
                             className="py-4"
                             button={{ text: "Cart", onClick: () => setCartOpen(true) }}
@@ -153,7 +153,7 @@ function ProductPageContent({ params }: ProductPageProps) {
                     <div id="footer" data-section="footer">
                         <FooterBaseCard 
                             logoText="Hookah Haven"
-                            columns={[{ title: "Shop", items: [{ label: "Hookahs", href: "products" }, { label: "Tobacco", href: "products" }, { label: "Charcoal", href: "products" }, { label: "Accessories", href: "products" }] }, { title: "About Us", items: [{ label: "Our Story", href: "about" }, { label: "Customer Reviews", href: "testimonials" }] }, { title: "Support", items: [{ label: "FAQ", href: "faq" }, { label: "Contact", href: "contact" }, { label: "Shipping & Returns", href: "#" }] }]}
+                            columns={[{ title: "Shop", items: [{ label: "Hookahs", href: "/shop" }, { label: "Tobacco", href: "/shop" }, { label: "Charcoal", href: "/shop" }, { label: "Accessories", href: "/shop" }] }, { title: "About Us", items: [{ label: "Our Story", href: "#about" }, { label: "Customer Reviews", href: "#testimonials" }] }, { title: "Support", items: [{ label: "FAQ", href: "#faq" }, { label: "Contact", href: "#contact" }, { label: "Shipping & Returns", href: "#" }] }]} 
                             copyrightText="© 2024 Hookah Haven. All rights reserved."
                         />
                     </div>
@@ -178,7 +178,7 @@ function ProductPageContent({ params }: ProductPageProps) {
             <ReactLenis root>
                 <div id="nav" data-section="nav">
                     <NavbarStyleCentered
-                        navItems={[{ name: "Home", id: "/" }]}
+                        navItems={[{name:"Home",id:"/"},{name:"Shop",id:"/shop"},{name:"Blog",id:"/blog"},{name:"About",id:"#about"},{name:"Testimonials",id:"#testimonials"},{name:"FAQ",id:"#faq"}]}
                         brandName="Hookah Haven"
                         className="py-4"
                         button={{ text: "Cart", onClick: () => setCartOpen(true) }}
@@ -223,10 +223,10 @@ function ProductPageContent({ params }: ProductPageProps) {
                 <div id="footer" data-section="footer">
                     <FooterBaseCard 
                         logoText="Hookah Haven"
-                        columns={[{ title: "Shop", items: [{ label: "Hookahs", href: "products" }, { label: "Tobacco", href: "products" }, { label: "Charcoal", href: "products" }, { label: "Accessories", href: "products" }] }, { title: "About Us", items: [{ label: "Our Story", href: "about" }, { label: "Customer Reviews", href: "testimonials" }] }, { title: "Support", items: [{ label: "FAQ", href: "faq" }, { label: "Contact", href: "contact" }, { label: "Shipping & Returns", href: "#" }] }]}
-                        copyrightText="© 2024 Hookah Haven. All rights reserved."
-                    />
-                </div>
+                        columns={[{ title: "Shop", items: [{ label: "Hookahs", href: "/shop" }, { label: "Tobacco", href: "/shop" }, { label: "Charcoal", href: "/shop" }, { label: "Accessories", href: "/shop" }] }, { title: "About Us", items: [{ label: "Our Story", href: "#about" }, { label: "Customer Reviews", href: "#testimonials" }] }, { title: "Support", items: [{ label: "FAQ", href: "#faq" }, { label: "Contact", href: "#contact" }, { label: "Shipping & Returns", href: "#" }] }]} 
+                            copyrightText="© 2024 Hookah Haven. All rights reserved."
+                        />
+                    </div>
             </ReactLenis>
         </ThemeProvider>
     );
