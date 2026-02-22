@@ -28,12 +28,8 @@ export default function BlogPage() {
                     <NavbarStyleCentered
                         navItems={[
                             { name: "Home", id: "/" },
-                            { name: "Products", id: "products" },
-                            { name: "About", id: "about" },
-                            { name: "Testimonials", id: "testimonials" },
-                            { name: "FAQ", id: "faq" },
                         ]}
-                        button={{ text: "Shop Now", href: "products" }}
+                        button={{ text: "Shop Now", href: "/shop" }}
                         brandName="Hookah Haven"
                         className="py-4"
                     />
@@ -84,7 +80,6 @@ export default function BlogPage() {
                                 },
                             ]}
                             copyrightText="© 2024 Hookah Haven. All rights reserved."
-                            useInvertedBackground={false}
                         />
                     </div>
             </ReactLenis>
