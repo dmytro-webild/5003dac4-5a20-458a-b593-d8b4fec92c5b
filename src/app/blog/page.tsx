@@ -26,9 +26,7 @@ export default function BlogPage() {
             <ReactLenis root>
                 <div id="nav" data-section="nav">
                     <NavbarStyleCentered
-                        navItems={[
-                            { name: "Home", id: "/" },
-                        ]}
+                        navItems={[{name:"Home",id:"/"},{name:"Shop",id:"/shop"},{name:"Blog",id:"/blog"},{name:"About",id:"#about"},{name:"Testimonials",id:"#testimonials"},{name:"FAQ",id:"#faq"}]}
                         button={{ text: "Shop Now", href: "/shop" }}
                         brandName="Hookah Haven"
                         className="py-4"
@@ -59,22 +57,22 @@ export default function BlogPage() {
                             columns={[
                                 {
                                     title: "Shop",                                    items: [
-                                        { label: "Hookahs", href: "products" },
-                                        { label: "Tobacco", href: "products" },
-                                        { label: "Charcoal", href: "products" },
-                                        { label: "Accessories", href: "products" },
+                                        { label: "Hookahs", href: "/shop" },
+                                        { label: "Tobacco", href: "/shop" },
+                                        { label: "Charcoal", href: "/shop" },
+                                        { label: "Accessories", href: "/shop" },
                                     ],
                                 },
                                 {
                                     title: "About Us",                                    items: [
-                                        { label: "Our Story", href: "about" },
-                                        { label: "Customer Reviews", href: "testimonials" },
+                                        { label: "Our Story", href: "#about" },
+                                        { label: "Customer Reviews", href: "#testimonials" },
                                     ],
                                 },
                                 {
                                     title: "Support",                                    items: [
-                                        { label: "FAQ", href: "faq" },
-                                        { label: "Contact", href: "contact" },
+                                        { label: "FAQ", href: "#faq" },
+                                        { label: "Contact", href: "#contact" },
                                         { label: "Shipping & Returns", href: "#" },
                                     ],
                                 },

@@ -3,7 +3,7 @@
 import React from 'react';
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import NavbarStyleCentered from '@/components/navbar/NavbarStyleCentered/NavbarStyleCentered';
-import HeroCentered from '@/components/sections/hero/HeroCentered';
+import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
 import ProductCardOne from '@/components/sections/product/ProductCardOne';
 import InlineImageSplitTextAbout from '@/components/sections/about/InlineImageSplitTextAbout';
 import FeatureCardTwentyFive from '@/components/sections/feature/FeatureCardTwentyFive';
@@ -29,23 +29,33 @@ export default function LandingPage() {
     >
       <div id="nav" data-section="nav">
         <NavbarStyleCentered 
-          navItems={[{name:"Home",id:"hero"},{name:"Products",id:"products"},{name:"About",id:"about"},{name:"Testimonials",id:"testimonials"},{name:"FAQ",id:"faq"}]} 
-          button={{text:"Shop Now",href:"products"}} 
+          navItems={[{name:"Home",id:"/"},{name:"Shop",id:"/shop"},{name:"Blog",id:"/blog"},{name:"About",id:"#about"},{name:"Testimonials",id:"#testimonials"},{name:"FAQ",id:"#faq"}]}
+          button={{text:"Shop Now",href:"/shop"}}
           brandName="Hookah Haven" 
           className="py-4" 
         />
       </div>
 
       <div id="hero" data-section="hero">
-        <HeroCentered 
-          title="Unwind with Hookah Haven" 
-          description="Discover the finest selection of hookah, tobacco, and accessories. Elevate your smoking experience." 
-          background={{variant: 'radial-gradient'}} 
-          avatars={[{src:"https://img.b2bpic.net/free-photo/young-man-wearing-blue-outfit-looking-happy_1298-197.jpg",alt:"User 1"},{src:"https://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg",alt:"User 2"},{src:"https://img.b2bpic.net/free-photo/women-shopping-buying-consumer-products-customer-day-celebration_23-2151623394.jpg",alt:"User 3"}]} 
-          avatarText="Loved by thousands of enthusiasts" 
-          buttons={[{text:"Explore Our Collection",href:"products"},{text:"Learn More",href:"about"}]} 
-          buttonAnimation="slide-up" 
-          className="h-svh lg:h-screen" 
+        <HeroSplitKpi
+          title="Unwind with Hookah Haven"
+          description="Discover the finest selection of hookah, tobacco, and accessories. Elevate your smoking experience."
+          background={{ variant: 'radial-gradient' }}
+          kpis={[
+            { value: '500+', label: 'Premium Products' },
+            { value: '10K+', label: 'Happy Customers' },
+            { value: 'Fast', label: 'Delivery' },
+          ]}
+          enableKpiAnimation={true}
+          buttons={[{ text: "Explore Our Collection", href: "/shop" }, { text: "Learn More", href: "#about" }]} 
+          buttonAnimation="slide-up"
+          avatars={[{ src: "https://img.b2bpic.net/free-photo/young-man-wearing-blue-outfit-looking-happy_1298-197.jpg", alt: "User 1" }, { src: "https://img.b2bpic.net/free-photo/smiling-man-sitting-cafe-table-gesturing_1262-1141.jpg", alt: "User 2" }, { src: "https://img.b2bpic.net/free-photo/women-shopping-buying-consumer-products-customer-day-celebration_23-2151623394.jpg", alt: "User 3" }]} 
+          avatarText="Loved by thousands of enthusiasts"
+          imageSrc="https://img.b2bpic.net/free-photo/pensive-tattooed-man-is-sitting-armchair-starting-smoke-hookah-there-are-nice-vapour_613910-20763.jpg"
+          imageAlt="Man enjoying hookah"
+          imagePosition="right"
+          mediaAnimation="slide-up"
+          className="h-svh lg:h-screen"
         />
       </div>
 
@@ -65,7 +75,7 @@ export default function LandingPage() {
         <InlineImageSplitTextAbout 
           heading={[{type:'text',content:"Bringing you the "},{type:'image',src:"https://img.b2bpic.net/free-photo/pensive-tattooed-man-is-sitting-armchair-starting-smoke-hookah-there-are-nice-vapour_613910-20763.jpg",alt:"Hookah smoke"},{type:'text',content:" best of hookah culture."}]} 
           useInvertedBackground={true} 
-          buttons={[{text:"Our Story",href:"#about"},{text:"Shop Now",href:"products"}]} 
+          buttons={[{text:"Our Story",href:"#about"},{text:"Shop Now",href:"/shop"}]} 
           buttonAnimation="slide-up" 
         />
       </div>
@@ -110,7 +120,7 @@ export default function LandingPage() {
           tagIcon={Mail} 
           title="Ready to Elevate Your Hookah Experience?" 
           description="Whether you have questions, need recommendations, or want to place a bulk order, our team is here to help." 
-          buttons={[{text:"Contact Us",href:"#contact"},{text:"Shop All Products",href:"products"}]} 
+          buttons={[{text:"Contact Us",href:"#contact"},{text:"Shop All Products",href:"/shop"}]} 
           background={{variant: 'sparkles-gradient'}} 
           useInvertedBackground={true} 
         />
@@ -119,7 +129,7 @@ export default function LandingPage() {
       <div id="footer" data-section="footer">
         <FooterBaseCard 
           logoText="Hookah Haven" 
-          columns={[{title:"Shop",items:[{label:"Hookahs",href:"products"},{label:"Tobacco",href:"products"},{label:"Charcoal",href:"products"},{label:"Accessories",href:"products"}]},{title:"About Us",items:[{label:"Our Story",href:"about"},{label:"Customer Reviews",href:"testimonials"}]},{title:"Support",items:[{label:"FAQ",href:"faq"},{label:"Contact",href:"contact"},{label:"Shipping & Returns",href:"#"}]}]} 
+          columns={[{title:"Shop",items:[{label:"Hookahs",href:"/shop"},{label:"Tobacco",href:"/shop"},{label:"Charcoal",href:"/shop"},{label:"Accessories",href:"/shop"}]},{title:"About Us",items:[{label:"Our Story",href:"#about"},{label:"Customer Reviews",href:"#testimonials"}]},{title:"Support",items:[{label:"FAQ",href:"#faq"},{label:"Contact",href:"#contact"},{label:"Shipping & Returns",href:"#"}]}]} 
           copyrightText="© 2024 Hookah Haven. All rights reserved." 
         />
       </div>
